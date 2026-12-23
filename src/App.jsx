@@ -21,12 +21,17 @@ export default function App() {
     });
   }
 
+  let resultsContent = <p className="center">Please enter a duration greater than zero.</p>;
+  if(userInput.duration >= 1){
+    resultsContent = <Results input={userInput} />;
+  }
+
   return (
     <>
       <Header />
       <main>
         <UserInput userInput={userInput} onChange={handleInputChange} />
-        <Results input={userInput} />
+        {resultsContent}
       </main>
     </>
   );
