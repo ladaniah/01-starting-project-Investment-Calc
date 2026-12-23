@@ -26,7 +26,7 @@ export default function App() {
       <Header />
       <main>
         <UserInput userInput={userInput} onChange={handleInputChange} />
-        <Results />
+        <Results input={userInput} />
       </main>
     </>
   );
